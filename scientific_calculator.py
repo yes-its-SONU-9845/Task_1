@@ -89,8 +89,7 @@ def scientific_calculator():
 
 
 # ------ MAIN PROGRAM ------ #
-
-print("===== CALCULATOR BY PRIYA =====")
+print("calculator by SNEHA")
 
 while True:
 
